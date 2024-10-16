@@ -1,20 +1,20 @@
-# {{cookiecutter.service_name}}
+# {{service_name}}
 
-Project: {{cookiecutter.project_name}}
+Project: {{project_name}}
 
-Description: {{cookiecutter.project_description}}
+Description: {{project_description}}
 
-Slug: {{cookiecutter.project_slug}}
+Slug: {{project_slug}}
 
-Schedule: {{cookiecutter.schedule}}
+Schedule: {{schedule}}
 
-Endpoint: {{cookiecutter.endpoint}}
+Endpoint: {{endpoint}}
 
-Timeout: {{cookiecutter.timeout}}
+Timeout: {{timeout}}
 
-Version: {{cookiecutter.version}}
+Version: {{version}}
 
-Release Date: {{cookiecutter.release_date}}
+Release Date: {{release_date}}
 
 Top level variable: {{ title }}
 
